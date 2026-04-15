@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>채용공고 서비스</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <aside class="job-tabs" aria-label="채용공고 목록">
+        <h1>채용공고</h1>
+        <ul id="jobTabList" role="tablist" aria-orientation="vertical"></ul>
+      </aside>
+
+      <section class="job-detail" aria-live="polite">
+        <article id="jobDetailCard"></article>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
